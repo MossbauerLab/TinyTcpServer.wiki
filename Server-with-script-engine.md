@@ -1,1 +1,1 @@
-aaa
+Soon here will be detailed info about how to specify server behavior with C# script. 
