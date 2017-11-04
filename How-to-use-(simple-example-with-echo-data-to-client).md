@@ -1,8 +1,10 @@
 It usage is quite simple, full code your could see in unit tests project in solution, but shortly it is written below:
-
 `
+
     // somewhere server declared and logger too
+
     private ITcpServer _server;
+
     private readonly ILog _logger;
 
     // Configure logger i.e. in constructor of class uses TinyTcpServer (TestTcpServer)
