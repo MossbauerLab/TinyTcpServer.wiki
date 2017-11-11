@@ -7,3 +7,5 @@ Example of own implementation of Echo server (RFC 862): https://github.com/Mossb
 Example of own implementation of Time server (RFC 862): https://github.com/MossbauerLab/TinyTcpServer/wiki/Time-tcp-server-(RFC-868)
 
 Server console documentation: https://github.com/MossbauerLab/TinyTcpServer/wiki/Server-console
+
+Also there is a GUI Win Forms project: https://github.com/MossbauerLab/TinyTcpServer/tree/master/GUI/MossbauerLab.TinyTcpServer.MnGUI
