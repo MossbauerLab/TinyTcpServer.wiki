@@ -5,3 +5,5 @@ Main example is here: https://github.com/MossbauerLab/TinyTcpServer/wiki/Scripte
 Example of own implementation of Echo server (RFC 862): https://github.com/MossbauerLab/TinyTcpServer/wiki/Echo-tcp-server-(RFC-862)
 
 Example of own implementation of Time server (RFC 862): https://github.com/MossbauerLab/TinyTcpServer/wiki/Time-tcp-server-(RFC-868)
+
+Server console documentation: https://github.com/MossbauerLab/TinyTcpServer/wiki/Server-console
