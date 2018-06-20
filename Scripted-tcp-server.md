@@ -23,6 +23,8 @@ Example of how to use FlexibleTcpServer is very simple:
 
     public void Init()
     {
-        _server = new FlexibleTcpServer(Script, LocalIpAddress, ServerPort);    
+        CompilerOptions options = new CompilerOptions();
+        // assign options properties (see Console project 4 examples
+        _server = new FlexibleTcpServer(Script, LocalIpAddress, ServerPort, options);    
     }
 `
